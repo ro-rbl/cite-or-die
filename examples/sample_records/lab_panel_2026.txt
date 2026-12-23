@@ -1,0 +1,24 @@
+PATIENT RECORD (SYNTHETIC DEMO) — COMPREHENSIVE METABOLIC & THYROID PANEL
+Collection Date: 2026-03-14 | Facility: Northside Clinical Lab
+Patient ID: DEMO-0042
+
+THYROID FUNCTION:
+TSH (Thyroid Stimulating Hormone): 6.84 mIU/L (Ref: 0.45 - 4.50 mIU/L) [HIGH]
+Free T4 (Thyroxine): 1.08 ng/dL (Ref: 0.82 - 1.77 ng/dL) [NORMAL]
+Thyroid Peroxidase Antibodies (TPOAb): 14 IU/mL (Ref: < 34 IU/mL) [NORMAL]
+
+LIPID PANEL:
+Total Cholesterol: 184 mg/dL (Ref: < 200 mg/dL) [NORMAL]
+LDL Cholesterol (calc): 102 mg/dL (Ref: < 100 mg/dL) [BORDERLINE]
+HDL Cholesterol: 64 mg/dL (Ref: > 40 mg/dL) [NORMAL]
+--- PAGE 2 ---
+NUTRITIONAL & HEMATOLOGY MARKERS (Collection Date: 2026-03-14)
+Patient ID: DEMO-0042
+
+Vitamin D, 25-Hydroxy: 19 ng/mL (Ref: 30 - 100 ng/mL) [LOW]
+Vitamin B12: 512 pg/mL (Ref: 232 - 1245 pg/mL) [NORMAL]
+Ferritin: 74 ng/mL (Ref: 30 - 400 ng/mL) [NORMAL]
+Hemoglobin A1c: 5.2% (Ref: 4.8 - 5.6%) [NORMAL]
+
+LAB COMMENT:
+Specimen arrived unhemolyzed and met all quality control checks. Recommend clinical correlation for elevated TSH and vitamin D deficiency.

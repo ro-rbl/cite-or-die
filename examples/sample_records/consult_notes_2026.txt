@@ -1,0 +1,22 @@
+ENDOCRINOLOGY CONSULTATION NOTE (SYNTHETIC DEMO)
+Visit Date: 2026-03-21 | Provider: Dr. M. Alvarez, MD
+Patient ID: DEMO-0042
+
+ASSESSMENT:
+Subclinical hypothyroidism with mildly elevated TSH (6.84 mIU/L) and normal free T4 (1.08 ng/dL). Mild morning fatigue improved since February. Concurrent vitamin D insufficiency noted on 2026-03-14 bloodwork.
+
+MEDICATION PLAN:
+Continue levothyroxine 50 mcg daily and recheck TSH and free T4 in 8 weeks.
+Start Vitamin D3 2000 IU daily with the largest meal of the day and retest 25-OH Vitamin D in 12 weeks.
+Take levothyroxine on an empty stomach at least 60 minutes before coffee or calcium supplements.
+--- PAGE 2 ---
+CARDIOVASCULAR & FOLLOW-UP NOTES (Visit Date: 2026-03-21)
+Patient ID: DEMO-0042
+
+REVIEW OF SYSTEMS & VITALS:
+Blood pressure 118/74 mmHg seated. Weight stable at 71.4 kg.
+No adverse cardiac symptoms reported; resting heart rate measured at 68 bpm.
+No palpitations, chest pain, or heat intolerance.
+
+FOLLOW-UP:
+Portal message scheduled for 2026-05-16 to review repeat thyroid panel. Do not alter levothyroxine dosage before repeat blood draw unless new symptoms arise.

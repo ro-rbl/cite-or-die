@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="310" viewBox="0 0 760 310">
+<rect width="100%" height="100%" fill="#0d1117" rx="10"/>
+<text x="24" y="28" fill="#f0f6fc" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="15" font-weight="bold">cite-or-die :: Verification Precision &amp; Score by Attempt</text>
+<text x="24" y="45" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">Best: try #3 (4/4 verified, 100.0% precision) — Summarize abnormal lab markers, medication plan, and cardiac sta</text>
+<line x1="64" y1="254.0" x2="730" y2="254.0" stroke="#21262d" stroke-width="1"/>
+<text x="56" y="258.0" text-anchor="end" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10">0%</text>
+<line x1="64" y1="204.5" x2="730" y2="204.5" stroke="#21262d" stroke-width="1"/>
+<text x="56" y="208.5" text-anchor="end" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10">25%</text>
+<line x1="64" y1="155.0" x2="730" y2="155.0" stroke="#21262d" stroke-width="1"/>
+<text x="56" y="159.0" text-anchor="end" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10">50%</text>
+<line x1="64" y1="105.5" x2="730" y2="105.5" stroke="#21262d" stroke-width="1"/>
+<text x="56" y="109.5" text-anchor="end" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10">75%</text>
+<line x1="64" y1="56.0" x2="730" y2="56.0" stroke="#21262d" stroke-width="1"/>
+<text x="56" y="60.0" text-anchor="end" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10">100%</text>
+<rect x="141.0" y="188.0" width="68.0" height="66.0" fill="#f85149" rx="4" opacity="0.88"/>
+<text x="175.0" y="182.0" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" font-weight="bold">1/3</text>
+<text x="175.0" y="284" text-anchor="middle" fill="#c9d1d9" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">Try 1</text>
+<text x="175.0" y="298" text-anchor="middle" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="9">draft</text>
+<rect x="363.0" y="122.0" width="68.0" height="132.0" fill="#d29922" rx="4" opacity="0.88"/>
+<text x="397.0" y="116.0" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" font-weight="bold">2/3</text>
+<text x="397.0" y="284" text-anchor="middle" fill="#c9d1d9" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">Try 2</text>
+<text x="397.0" y="298" text-anchor="middle" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="9">repair</text>
+<rect x="585.0" y="56.0" width="68.0" height="198.0" fill="#2ea043" rx="4" opacity="0.88"/>
+<text x="619.0" y="68.0" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" font-weight="bold">4/4</text>
+<text x="619.0" y="284" text-anchor="middle" fill="#c9d1d9" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">Try 3</text>
+<text x="619.0" y="298" text-anchor="middle" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="9">critic_repair</text>
+<polyline fill="none" stroke="#58a6ff" stroke-width="2.5" points="175.0,254.0 397.0,171.5 619.0,56.0"/>
+<circle cx="175.0" cy="254.0" r="4" fill="#58a6ff" stroke="#0d1117" stroke-width="1.5"/>
+<circle cx="397.0" cy="171.5" r="4" fill="#58a6ff" stroke="#0d1117" stroke-width="1.5"/>
+<circle cx="619.0" cy="56.0" r="4" fill="#58a6ff" stroke="#0d1117" stroke-width="1.5"/>
+<text x="515" y="28" fill="#2ea043" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10">■ Verified Precision</text>
+<text x="645" y="28" fill="#58a6ff" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10">● Score</text>
+</svg>
